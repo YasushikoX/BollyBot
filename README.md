@@ -1,4 +1,4 @@
-# **BoliBot**
+# **BollyBot**
 ![alt text](https://github.com/YasushikoX/BollyBot/blob/main/3.%20Other/Images/CAD/Around%20Finishing/TeniBot_2023-May-02_02-55-00AM-000_CustomizedView31001080902.png?raw=true)
 
 ## **About this project**
